@@ -18,21 +18,22 @@ The homepage is divided into **3 main sections**:
 
 ┌────────────────────────────────────────────────────────────────────┬──────────────────────────┐
 │                                                                    │                          │
-│         📝 CREATE NEW EVENT                                        │    📅 EVENTS FEED        │
+│         📝 CREATE meeting                                        │    📅 EVENTS FEED        │
 │         (Top Left - 65% width)                                     │    (Right - 35% width)   │
 │                                                                    │    Full Height           │
 │  ┌────────────────────────────────────────┐  │                                                │
 │  │ Event Title                            │  │  ┌──────────────────────────────────────────┐  │
-│  │ [Input field]                          │  │  │  [Post New Event] [Browse All]           │  │
+│  │ [Input field]                          │  │  │  [Post New Event] [Browse All] [View on map]           │  │
 │  └────────────────────────────────────────┘  │  └──────────────────────────────────────────┘  │
-│                                              │                                                │
-│  ┌────────────────────────────────────────┐  │  ┌──────────────────────────────────────────┐  │
-│  │ Category                               │  │  │ 📅 Weekend Brunch Meetup                │  │
-│  │ [Dropdown: Restaurant, Cafe, Park...   │  │  │ Downtown Cafes                          │  │
-│  └────────────────────────────────────────┘  │  │ 👥 12 people · ⭐ 4.5 rating          │  │
-│                                              │  │ 📍 2.3 km away · ☕ Cafe               │  │
-│  ☑️ Allow Voting                            │  │ [View Details] [Join Event]             │  │
-│                                              │  └──────────────────────────────────────────┘  │
+│                                              │    today    TUE    WED    THU    FRI   SAT  SUN
+      meeting time                                    21      22     23      24    25    26   27             │
+│                                               │  ┌──────────────────────────────────────────┐  │
+│                                                │  │ 📅 Weekend Brunch Meetup                │  │
+│                                                │  │ Downtown Cafes                          │  │
+│                                                   │  │ 👥 12 people · ⭐ 4.5 rating          │  │
+│                                              │    │ 📍 2.3 km away · ☕ Cafe               │  │
+│  ☑️ Allow Voting                            │      │ [View Details] [Join Event]             │  │
+│                                              │    └──────────────────────────────────────────┘  │
 │  ┌────────────────────────────────────────┐  │                                                │
 │  │       [Create Event Button]            │  │  ┌──────────────────────────────────────────┐  │
 │  └────────────────────────────────────────┘  │  │ 🏀 Basketball Pickup Game               │  │
@@ -308,10 +309,10 @@ The homepage is divided into **3 main sections**:
 
 #### Dimensions
 - **Container Max Width**: `1400px` (wider layout)
-- **Left Column**: 65% width
+- **Left Column**: 35% width
   - Top: Create Event (50% height, min 400px)
   - Bottom: Venue Lists (50% height, scrollable)
-- **Right Panel**: 35% width
+- **Right Panel**: 65% width
   - Events Feed (100% height, scrollable)
 - **Column Gap**: `3rem` (48px)
 - **Row Gap**: `2rem` (32px)
@@ -565,7 +566,7 @@ Each feature is a **separate page** with its own route:
 
 .homepage-main {
   display: grid;
-  grid-template-columns: 65% 35%;
+  grid-template-columns: 35% 65%;
   gap: 3rem;
   margin-top: 2rem; /* Space after nav bar */
 }
@@ -611,7 +612,7 @@ const routes = [
 @media (min-width: 1024px) {
   .homepage-main {
     display: grid;
-    grid-template-columns: 65% 35%;
+    grid-template-columns: 35% 65%;
     max-width: 1400px;
   }
   .hero-cards {

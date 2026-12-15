@@ -63,7 +63,7 @@ We propose *Where to Meet*, a **lightweight, location-based group decision platf
 - **Manage Participants**: Reviews anonymous location submissions; controls visibility settings.  
 - **Generate Candidate Locations**:  
   - Default: Centroid algorithm.  
-  - **Circle-based search**: After aggregating participant locations, the system computes a central point and draws a circle covering all participants.  
+  - **Circle-based search**: After aggregating participant locations, the system computes a central point and draws a circle in the middle.  
   - The algorithm then queries location databases (e.g., restaurants, basketball courts) and pinpoints all matching POIs inside the circle.  
 - **Coordinate Decision Process**:  
   - Enables or disables voting.  
